@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%" role="img" aria-label="MOHIT — TRMY 2027 Fresh Start Banner">
+  <defs>
+    <linearGradient id="bgGradHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07070c"/>
+      <stop offset="55%" stop-color="#0c0d16"/>
+      <stop offset="100%" stop-color="#110912"/>
+    </linearGradient>
+
+    <radialGradient id="crimsonAurora" cx="22%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#FF3B30" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FF3B30" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FF3B30" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cyanAurora" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#00C9FF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#00C9FF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00C9FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="goldAurora" cx="50%" cy="88%" r="46%">
+      <stop offset="0%" stop-color="#FFD60A" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#FF3B30" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0a0a0f" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ridgeFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b1d30" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0a0a10" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="ridgeMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161422"/>
+      <stop offset="100%" stop-color="#08080d"/>
+    </linearGradient>
+
+    <linearGradient id="ridgeNear" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120c14"/>
+      <stop offset="100%" stop-color="#07070b"/>
+    </linearGradient>
+
+    <linearGradient id="lidarCone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00C9FF" stop-opacity="0.48"/>
+      <stop offset="70%" stop-color="#00C9FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00C9FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="orbitStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3B30" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#FF3B30" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#00C9FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFD60A" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3B30"/>
+      <stop offset="38%" stop-color="#FFD60A"/>
+      <stop offset="72%" stop-color="#00C9FF"/>
+      <stop offset="100%" stop-color="#BF5AF2"/>
+    </linearGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="1200" height="380" rx="18"/>
+    </clipPath>
+
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .font-ui { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+    .aurora-breathe { animation: auroraPulse 7s ease-in-out infinite alternate; }
+    .aurora-breathe-delay { animation: auroraPulse 8.5s ease-in-out 1.5s infinite alternate; }
+    @keyframes auroraPulse {
+      0% { opacity: 0.72; transform: scale(1); }
+      100% { opacity: 1; transform: scale(1.04); }
+    }
+
+    .beacon-dot { animation: beaconPing 1.8s ease-in-out infinite; transform-origin: center; }
+    @keyframes beaconPing {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(1.45); }
+    }
+
+    .drone-float { animation: droneHover 4.2s ease-in-out infinite; }
+    @keyframes droneHover {
+      0%, 100% { transform: translate(0px, 0px) rotate(-1.5deg); }
+      50% { transform: translate(0px, -9px) rotate(1.5deg); }
+    }
+
+    .lidar-sweep { animation: sweepBeam 3.6s ease-in-out infinite alternate; transform-origin: 965px 124px; }
+    @keyframes sweepBeam {
+      0% { transform: rotate(-10deg); opacity: 0.78; }
+      100% { transform: rotate(10deg); opacity: 0.98; }
+    }
+
+    .spark-rise-1 { animation: floatUp1 6s linear infinite; }
+    .spark-rise-2 { animation: floatUp2 7.5s linear 1.4s infinite; }
+    .spark-rise-3 { animation: floatUp1 5.4s linear 2.6s infinite; }
+    @keyframes floatUp1 {
+      0% { transform: translateY(28px); opacity: 0; }
+      20% { opacity: 0.9; }
+      80% { opacity: 0.75; }
+      100% { transform: translateY(-95px); opacity: 0; }
+    }
+    @keyframes floatUp2 {
+      0% { transform: translateY(20px); opacity: 0; }
+      25% { opacity: 0.85; }
+      75% { opacity: 0.6; }
+      100% { transform: translateY(-110px); opacity: 0; }
+    }
+
+    .orbit-dash {
+      stroke-dasharray: 10 10;
+      animation: dashFlow 18s linear infinite;
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -360; }
+    }
+
+    .scanline {
+      animation: scanMove 6s linear infinite;
+    }
+    @keyframes scanMove {
+      0% { transform: translateY(-40px); opacity: 0; }
+      15% { opacity: 0.35; }
+      85% { opacity: 0.35; }
+      100% { transform: translateY(380px); opacity: 0; }
+    }
+
+    .ring-spin {
+      transform-origin: 965px 118px;
+      animation: slowSpin 24s linear infinite;
+    }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base Obsidian Backdrop -->
+    <rect width="1200" height="380" fill="url(#bgGradHero)"/>
+    <rect width="1200" height="380" fill="url(#techGrid)"/>
+
+    <!-- Aurora / New Year Fresh Start Glows -->
+    <rect width="1200" height="380" fill="url(#crimsonAurora)" class="aurora-breathe"/>
+    <rect width="1200" height="380" fill="url(#cyanAurora)" class="aurora-breathe-delay"/>
+    <rect width="1200" height="380" fill="url(#goldAurora)"/>
+
+    <!-- Subtle Orbital Arcs -->
+    <path d="M -80 315 Q 520 15 1290 190" fill="none" stroke="url(#orbitStroke)" stroke-width="1.6" class="orbit-dash"/>
+    <path d="M 140 385 Q 720 65 1240 120" fill="none" stroke="#00C9FF" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 8"/>
+
+    <!-- Orbital Satellite Node moving along Upper Arc -->
+    <g filter="url(#softGlow)">
+      <circle r="4" fill="#FFD60A">
+        <animateMotion dur="11s" repeatCount="indefinite" path="M -80 315 Q 520 15 1290 190"/>
+      </circle>
+      <circle r="9" fill="none" stroke="#FFD60A" stroke-opacity="0.45" stroke-width="1">
+        <animateMotion dur="11s" repeatCount="indefinite" path="M -80 315 Q 520 15 1290 190"/>
+      </circle>
+    </g>
+
+    <!-- Stylized Himalayan Ridge Layers (Uttarakhand Roots) -->
+    <path d="M 0 380 L 0 288 L 95 232 L 185 268 L 285 204 L 395 256 L 495 198 L 610 264 L 725 212 L 835 258 L 945 186 L 1065 245 L 1145 205 L 1200 232 L 1200 380 Z"
+          fill="url(#ridgeFar)" stroke="#00C9FF" stroke-opacity="0.16" stroke-width="1"/>
+    <path d="M 0 380 L 0 316 L 130 272 L 245 304 L 365 254 L 470 296 L 605 242 L 735 294 L 860 238 L 975 282 L 1095 246 L 1200 286 L 1200 380 Z"
+          fill="url(#ridgeMid)" stroke="#FF3B30" stroke-opacity="0.22" stroke-width="1"/>
+    <path d="M 0 380 L 0 342 L 190 310 L 350 338 L 540 298 L 710 336 L 910 288 L 1075 328 L 1200 306 L 1200 380 Z"
+          fill="url(#ridgeNear)"/>
+
+    <!-- Wireframe Terrain Mesh Accents on Right Ridge -->
+    <g stroke="#00C9FF" stroke-opacity="0.24" stroke-width="1" fill="none">
+      <polyline points="835,258 945,186 1065,245"/>
+      <polyline points="875,266 945,212 1030,256"/>
+      <line x1="945" y1="186" x2="945" y2="282"/>
+      <circle cx="945" cy="186" r="3" fill="#00C9FF" fill-opacity="0.8"/>
+      <circle cx="1065" cy="245" r="2.5" fill="#FFD60A" fill-opacity="0.8"/>
+      <circle cx="835" cy="258" r="2.5" fill="#FF3B30" fill-opacity="0.8"/>
+    </g>
+
+    <!-- Autonomous LiDAR Drone + Scanning Cone -->
+    <g class="lidar-sweep">
+      <polygon points="965,124 855,278 1075,278" fill="url(#lidarCone)"/>
+      <line x1="965" y1="124" x2="885" y2="265" stroke="#00C9FF" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 4"/>
+      <line x1="965" y1="124" x2="1045" y2="265" stroke="#00C9FF" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 4"/>
+    </g>
+
+    <g class="drone-float">
+      <!-- Outer HUD Target Ring -->
+      <circle cx="965" cy="118" r="46" fill="none" stroke="#00C9FF" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="8 6" class="ring-spin"/>
+      <!-- Drone Frame -->
+      <line x1="930" y1="110" x2="1000" y2="110" stroke="#E2E4F0" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="953" y="104" width="24" height="14" rx="4" fill="#181826" stroke="#FF3B30" stroke-width="1.6"/>
+      <!-- Rotors -->
+      <ellipse cx="928" cy="105" rx="16" ry="3.2" fill="#00C9FF" fill-opacity="0.55"/>
+      <ellipse cx="1002" cy="105" rx="16" ry="3.2" fill="#00C9FF" fill-opacity="0.55"/>
+      <!-- Livox LiDAR Pod -->
+      <circle cx="965" cy="123" r="5" fill="#00C9FF" filter="url(#softGlow)"/>
+      <circle cx="965" cy="123" r="2" fill="#FFFFFF"/>
+    </g>
+
+    <!-- New Year 2027 Flourishing Sparks / Stars -->
+    <g>
+      <g class="spark-rise-1">
+        <circle cx="790" cy="215" r="2.2" fill="#FFD60A"/>
+        <circle cx="1095" cy="185" r="2.5" fill="#FF3B30"/>
+        <circle cx="670" cy="230" r="1.8" fill="#00C9FF"/>
+      </g>
+      <g class="spark-rise-2">
+        <circle cx="845" cy="195" r="1.8" fill="#BF5AF2"/>
+        <circle cx="1025" cy="220" r="2.2" fill="#FFD60A"/>
+        <circle cx="1135" cy="240" r="1.8" fill="#00C9FF"/>
+      </g>
+      <g class="spark-rise-3">
+        <path d="M 900 135 L 903 142 L 910 145 L 903 148 L 900 155 L 897 148 L 890 145 L 897 142 Z" fill="#FFD60A" fill-opacity="0.85"/>
+        <path d="M 1110 92 L 1112 97 L 1117 99 L 1112 101 L 1110 106 L 1108 101 L 1103 99 L 1108 97 Z" fill="#FF3B30" fill-opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- Subtle Vertical HUD Scanline -->
+    <rect x="0" y="0" width="1200" height="2" fill="#00C9FF" fill-opacity="0.18" class="scanline"/>
+
+    <!-- Left Content Block -->
+    <g transform="translate(56, 48)">
+      <!-- New Year 2027 Status Pill -->
+      <rect x="0" y="0" width="388" height="30" rx="15" fill="#141422" stroke="#FF3B30" stroke-opacity="0.65" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.5" fill="#FF3B30" class="beacon-dot"/>
+      <text x="33" y="19.5" class="font-mono" font-size="11.5" font-weight="700" fill="#F4F4F8" letter-spacing="1.4">2027 FRESH START  ·  WINTER ARC ACTIVE</text>
+
+      <!-- Main Hero Title -->
+      <text x="0" y="102" class="font-ui" font-size="68" font-weight="800" fill="#FFFFFF" letter-spacing="4">MOHIT</text>
+      <text x="276" y="102" class="font-mono" font-size="28" font-weight="700" fill="#FF3B30" letter-spacing="2">// TRMY</text>
+
+      <!-- Flourishing Gradient Rule -->
+      <rect x="0" y="122" width="540" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+      <!-- Role & Identity Line -->
+      <text x="0" y="158" class="font-ui" font-size="18" font-weight="600" fill="#E6E7F2" letter-spacing="0.4">
+        Physical AI &amp; Autonomous Robotics  ·  CXO @ Ulka AI  ·  ISRO / ACRS Researcher
+      </text>
+
+      <!-- Signature Quote -->
+      <text x="0" y="192" class="font-ui" font-size="15" font-style="italic" fill="#A6A8C2">
+        "From Uttarakhand's ridges — to building systems that map them from the sky."
+      </text>
+
+      <!-- Telemetry Chips Row -->
+      <g transform="translate(0, 224)">
+        <rect x="0" y="0" width="166" height="32" rx="8" fill="#10121c" stroke="#FF3B30" stroke-opacity="0.45"/>
+        <text x="14" y="20" class="font-mono" font-size="11" fill="#FF6961" font-weight="700">ORIGIN // 2003 UK</text>
+
+        <rect x="178" y="0" width="174" height="32" rx="8" fill="#10121c" stroke="#00C9FF" stroke-opacity="0.45"/>
+        <text x="192" y="20" class="font-mono" font-size="11" fill="#4DD8FF" font-weight="700">NODE // UPES AI/ML</text>
+
+        <rect x="364" y="0" width="186" height="32" rx="8" fill="#10121c" stroke="#FFD60A" stroke-opacity="0.45"/>
+        <text x="378" y="20" class="font-mono" font-size="11" fill="#FFD60A" font-weight="700">HOUSE // MODULARITY</text>
+
+        <rect x="562" y="0" width="194" height="32" rx="8" fill="#10121c" stroke="#BF5AF2" stroke-opacity="0.45"/>
+        <text x="576" y="20" class="font-mono" font-size="11" fill="#D58DFF" font-weight="700">ETHOS // BUILD &gt; NOISE</text>
+      </g>
+    </g>
+
+    <!-- Corner HUD Brackets -->
+    <path d="M 18 34 L 18 18 L 34 18" fill="none" stroke="#FF3B30" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 1166 18 L 1182 18 L 1182 34" fill="none" stroke="#00C9FF" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 18 346 L 18 362 L 34 362" fill="none" stroke="#FFD60A" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 1166 362 L 1182 362 L 1182 346" fill="none" stroke="#BF5AF2" stroke-width="2" stroke-opacity="0.7"/>
+
+    <!-- Outer Crisp Frame -->
+    <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+  </g>
+</svg>
